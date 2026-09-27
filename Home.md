@@ -1,6 +1,6 @@
 InTrade lets two players swap items, money, experience levels and points through one window. Both check the offers, press Ready, and the trade goes through at once. Nothing is lost if someone leaves, dies or the server crashes.
 
-Works on Paper 1.21.7 - 26.3. No client mod or resource pack needed.
+Works on Paper 1.21.1 - 26.3. No client mod or resource pack needed.
 
 <img src="images/trade-window.png" width="520" alt="Trade window">
 

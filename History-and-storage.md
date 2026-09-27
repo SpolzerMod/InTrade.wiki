@@ -17,7 +17,7 @@ Sometimes items can't be given back right away: the inventory is full, the playe
 
 ## Server crash
 
-While a trade is open, its items are in neither player's inventory. InTrade saves them to the database, so after a crash or a forced stop they are returned to their owners on the next start. The console shows `Recovered items from N interrupted trade(s)`.
+While a trade is open, its items are in neither player's inventory. InTrade writes every change of an offer to the database before the items move, and the player's data file remembers which saved offer it matches. After a crash or a forced stop, exactly that offer is returned when the player joins, so items are neither lost nor doubled. The console shows `Returned the items of an interrupted trade of <player> to trade mail`.
 
 ## SQLite or MySQL
 
@@ -41,7 +41,7 @@ Restart the server after changing `storage`. Tables are created automatically, a
 
 ## Several servers, one database
 
-Give every server its own `server-id` (`survival`, `skyblock`, ...) and point them to the same database.
+Give every server its own `server-id` (`survival`, `skyblock`, ...) and point them to the same database. If a second server starts with an id that a running server already uses, InTrade on it stays disabled and the console says so. After a crash the same server takes its id back, it only waits about 15 seconds on startup to make sure the old instance is really gone.
 
 * **Shared:** trade history, trade counts, the top.
 * **Per server:** items of open trades and items waiting for `/trade claim`. A player gets them back on the server where the trade happened.

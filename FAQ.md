@@ -20,7 +20,7 @@ Yes, through Geyser and Floodgate. The window is the same, amounts are typed in 
 
 ### Does it work on Spigot?
 
-No, InTrade needs Paper 1.21.7 or newer, or a fork of Paper such as Purpur.
+No, InTrade needs Paper 1.21.1 or newer, or a fork of Paper such as Purpur.
 
 ### Can I disable sneak + right-click?
 

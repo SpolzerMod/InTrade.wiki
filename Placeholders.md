@@ -2,7 +2,7 @@ Requires [PlaceholderAPI](https://www.spigotmc.org/resources/6245/). No expansio
 
 | Placeholder | Shows |
 | --- | --- |
-| `%intrade_trades%` | Number of completed trades of an online player |
+| `%intrade_trades%` | Number of trades of an online player. Trades with the same partner count once per `stats.pair-cooldown-minutes` |
 | `%intrade_trading%` | `true` while the player has a trade open |
 | `%intrade_accepting%` | `false` if the player turned requests off with `/trade toggle` |
 | `%intrade_top_<n>_name%` | Name of the player in place `n` of the top |

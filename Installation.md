@@ -10,7 +10,7 @@ That's it, players can already trade items and experience levels. For money and 
 
 | | |
 | --- | --- |
-| Server | Paper 1.21.7 - 26.3 (or a fork of Paper) |
+| Server | Paper 1.21.1 - 26.3 (or a fork of Paper) |
 | Java | whatever your Paper version needs, 21 or newer |
 
 ## Optional plugins
